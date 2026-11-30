@@ -1,6 +1,6 @@
 <img align="left" width="350px" src= "https://file.garden/ab34Y4SjXgezM_wx/tint2"> 
 <p align="left">⠀   
-—  　   　<a href="https://fluffle.cc/osk"> fluffle </a><br><br>
+— 　   <a href="https://fluffle.cc/osk"> fluffle </a>　 <a href="https://duval.atabook.org/"> atabook </a><br><br>
   freyr,⠀⠀vinny⠀⠀18yrs<br><br>
 c*h ok unless with friends<br><br>
 doubles⠀⠀&⠀⠀-15⠀⠀dni<br><br>
