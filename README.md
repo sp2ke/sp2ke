@@ -6,5 +6,6 @@
  　c*h ok unless with friends<br><br>
  　 no dni i freely block & hide <br><br>
  　 iwec⠀⠀always⠀⠀dnc⠀⠀˘ 𓈒  ⁺<br><br>
-</p> </td>
+</td>
 </table>
+</p>
