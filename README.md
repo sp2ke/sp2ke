@@ -1,4 +1,4 @@
-<p align="justify">⠀
+<p align="center">⠀
 <table>
   <td> <img align="left" height="250px" src= "https://file.garden/ab34Y4SjXgezM_wx/kiibo"> </td>
  <td>— 　<img src="https://komarev.com/ghpvc/?username=sp2ke&style=flat-square&color=000000&label=.᮫˳˳.&base=0&abbreviated=true" alt="GitHub Profile Views" /> 　<a href="https://fluffle.cc/freyr"> info</a>　<a href="https://duval.atabook.org/"> atabook</a><br><br>
