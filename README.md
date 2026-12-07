@@ -7,7 +7,7 @@ v late responses⠀⠀<ins>cudcomf</ins><br>
 <ins>no dni</ins> i freely block & hide <br>
 iwec⠀⠀always⠀⠀dnc⠀⠀˘ 𓈒  ⁺<br> </sub>
 <table>
-  <td> <a href="https://fluffle.cc/freyr"> info</a>　<a href="https://duval.atabook.org/"> atabook</a><br><br> <img align="left" height="250px" src= "https://file.garden/ab34Y4SjXgezM_wx/HQciAk8aAAAK9cK.jpg"> 
+<td><a href="https://fluffle.cc/freyr">info</a>⠀⠀<a href="https://duval.atabook.org/"> atabook</a><br><br>⠀ <img align="left" height="250px" src= "https://file.garden/ab34Y4SjXgezM_wx/HQciAk8aAAAK9cK.jpg"> 
  
  
 </td>
