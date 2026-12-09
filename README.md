@@ -9,7 +9,7 @@ iwec⠀⠀always⠀⠀dnc⠀⠀˘ 𓈒  ⁺<br> </sub>
 
 <br>
 <table>
-<td><sub><a href="https://fluffle.cc/rhode">info</a>⠀⠀<a href="https://rentry.co/irlarg"> alt </a>⠀⠀ <a href="https://duval.atabook.org/"> atabook</a><br><br>⠀ <img align="left" height="250px" src= "https://file.garden/ab34Y4SjXgezM_wx/140122642_p1_master1200.jpg"></sub> <details>
+<td><sub><a href="https://fluffle.cc/rhode">info</a>⠀⠀<a href="https://rentry.co/irlarg"> alt </a>⠀⠀ <a href="https://https://boogeyman.atabook.org//"> atabook</a><br><br>⠀ <img align="left" height="250px" src= "https://file.garden/ab34Y4SjXgezM_wx/140122642_p1_master1200.jpg"></sub> <details>
 <summary><sub></sub></summary>
 <sub> <a href="https://github.com/pt-fandom"> pt-fandom's</a> spoke </sub>
 </details>
