@@ -1,11 +1,11 @@
-
+<br>
 <div id="header"align="left">
-  — 　<img src="https://komarev.com/ghpvc/?username=sp2ke&style=flat-square&color=ef7196&label=.᮫˳˳.&base=0&abbreviated=true" alt="GitHub Profile Views" /> 　
+ ⠀ — 　<img src="https://komarev.com/ghpvc/?username=sp2ke&style=flat-square&color=ef7196&label=.᮫˳˳.&base=0&abbreviated=true" alt="GitHub Profile Views" /> 　
 
-<sub><ins>freyr,</ins>⠀or⠀⠀⠀vinny⠀⠀18yrs<br>
-v late responses⠀⠀<ins>cudcomf</ins><br>
-<ins>no dni</ins> i freely block & hide <br>
-iwec⠀⠀always⠀⠀dnc⠀⠀˘ 𓈒  ⁺<br> </sub>
+<sub><ins>fedya,</ins>⠀or⠀⠀⠀spoke⠀⠀18yrs<br>
+v late responses⠀⠀⠀<ins>cudcomf</ins><br>
+<ins>no dni</ins> i freely block⠀⠀& hide <br>
+iwc⠀always⠀⠀⠀⠀⠀⠀dnc⠀⠀˘ 𓈒  ⁺<br> </sub>
 
 <br>
 <table>
