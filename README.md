@@ -1,6 +1,6 @@
 <br>
 <div id="header"align="left">
- ⠀ — 　<img src="https://komarev.com/ghpvc/?username=sp2ke&style=flat-square&color=ef7196&label=.᮫˳˳.&base=0&abbreviated=true" alt="GitHub Profile Views" /> 　
+ ⠀ — 　<img src="https://komarev.com/ghpvc/?username=sp2ke&style=flat-square&color=302c99&label=.᮫˳˳.&base=0&abbreviated=true" alt="GitHub Profile Views" /> 　
 
 <sub><ins>fedya,</ins>⠀or⠀⠀⠀spoke⠀⠀18yrs<br>
 v late responses⠀⠀⠀<ins>cudcomf</ins><br>
@@ -9,7 +9,7 @@ iwc⠀always⠀⠀⠀⠀⠀⠀dnc⠀⠀˘ 𓈒  ⁺<br> </sub>
 
 <br>
 <table>
-<td><sub><a href="https://fluffle.cc/rhode">info</a>⠀⠀<a href="https://rentry.co/irlarg"> alt </a>⠀⠀ <a href="https://duval.atabook.org/"> atabook</a><br><br>⠀ <img align="left" height="250px" src= "https://file.garden/ab34Y4SjXgezM_wx/explod"></sub> <details>
+<td><sub><a href="https://fluffle.cc/rhode">info</a>⠀⠀<a href="https://rentry.co/irlarg"> alt </a>⠀⠀ <a href="https://duval.atabook.org/"> atabook</a><br><br>⠀ <img align="left" height="250px" src= "https://file.garden/ab34Y4SjXgezM_wx/HWLrHKTaoAANGh8.jpg"></sub> <details>
 <summary><sub></sub></summary>
 <sub> <a href="https://github.com/pt-fandom"> pt-fandom's</a> spoke </sub>
 </details>
