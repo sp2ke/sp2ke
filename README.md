@@ -9,7 +9,7 @@ iwc⠀always⠀⠀⠀⠀⠀⠀dnc⠀⠀˘ 𓈒  ⁺<br> </sub>
 
 <br>
 <table>
-<td><sub><a href="https://fluffle.cc/rhode">info</a>⠀⠀<a href="https://rentry.co/irlarg"> alt </a>⠀⠀ <a href="https://duval.atabook.org/"> atabook</a>⠀⠀ <br><br> <img align="left" height="250px" src= "https://file.garden/ab34Y4SjXgezM_wx/HPsEnPcakAAPL8-.png"></sub><details>
+<td><sub><a href="https://fluffle.cc/rhode">info</a>⠀⠀<a href="https://rentry.co/irlarg"> alt </a>⠀⠀ <a href="https://duval.atabook.org/"> atabook</a>⠀⠀ <a href="https://pluralkit.xyz/s/oyopcx"> pluralkit </a><br><br> <img align="left" height="250px" src= "https://file.garden/ab34Y4SjXgezM_wx/HPsEnPcakAAPL8-.png"></sub><details>
 <summary><sub></sub></summary>
 <sub> <a href="https://github.com/pt-fandom"> pt-fandom's</a> spoke <br> <a href="https://github.com/pt-pokemon"> pt-pokemon's </a> espurr and grusha </sub>
 </details>
