@@ -37,7 +37,7 @@
  ❤︎ <a href="https://github.com/only4fever">ყ𝛐υֹׅ</a> #<a href="https://github.com/MobIsmissingID">ıᑯı𝛐𝗍ꜱ</a>⠀<img src="https://file.garden/ab34Y4SjXgezM_wx/elliotarrow1.gifv" height="25">
 </details> 
    <details>
- <summary>♡⃟࿔ ̳ </summary> 
+ <summary>⠀♡⃟࿔ ̳ </summary> 
  <sub> 𝗍ჩ⍺n𝗸⠀ყ𝛐υֹׅ ᵎ!ᵎ <br> <a href="https://github.com/pt-fandom"> pt-fandom</a><br> <a href="https://github.com/PT-LIMINAL-TITLES"> pt-liminal-title</a><br> <a href="https://github.com/SPECTERS-PUPPETS"> specter-puppets </a> <br> <a href="https://github.com/pt-pokemon"> pt-pokemon</a><br> </sub>
 </details> 
  </th> 
