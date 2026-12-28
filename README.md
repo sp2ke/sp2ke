@@ -33,7 +33,7 @@
 ︶🌺 <sub>𝗍ჩıꜱ⠀⠀<a href="https://github.com/sp2ke">ω⍺ꜱ</a> ⠀𝗍ჩ𝗲⠀⠀𝗽<a href="https://github.com/sp2ke">𝗋𝗲𝗍𝗍ı</a>𝗲ꜱ𝗍⠀⠀ℓı𝗲⠀<br> ׁ⠀⠀﹏<a href="https://github.com/sp2ke">☐ॱ़۫</a>⠀⠀𝗍ჩ⍺𝗍⠀ <b>⠀ı ⠀⠀𝗍𝛐ℓᑯ ⠀⠀𝗍</b>𝛐n<a href="https://github.com/sp2ke">ı𝗴ჩ𝗍</a> </sub>✦
  <th>
  <details>
- <summary>⠀۪🗝️ </summary> 
+ <summary>⠀۪🗝️</summary> 
  ❤︎ <a href="https://github.com/only4fever">ყ𝛐υֹׅ</a> #<a href="https://github.com/MobIsmissingID">ıᑯı𝛐𝗍ꜱ</a>⠀<img src="https://file.garden/ab34Y4SjXgezM_wx/elliotarrow1.gifv" height="25">
 </details> 
    <details>
