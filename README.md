@@ -30,7 +30,7 @@
  <img src="https://file.garden/ab34Y4SjXgezM_wx/tumblr_55df51a3fcdad119db01d022b991159c_2d8f1397_75.webp"> ♥︎♡˚ ۪ 𓂃 ⠀ı𝗇ƒ𝛐⠀<a href="https://fluffle.cc/rhode">¹</a> <a href="https://rentry.co/irlarg">²</a> <b>✧ 新</b><a href="https://duval.atabook.org/">book</a>ㅤ
  <br>
  <img src="https://file.garden/ab34Y4SjXgezM_wx/HXn0IpTXUAARr0u.png" width="105" align="center"> <a href="https://pluralkit.xyz/s/oyopcx"> 𐍬𝅮 ۪۪۪۪᳝۟  </a>p̽𝗸ı𝗍⠀ ׁྐ❚⠀ ू ⠀ ฺㅤฺฺ໋<br>
-︶🌺 𝗍ჩıꜱ <a href="https://github.com/sp2ke">ω⍺ꜱ</a> 𝗍ჩ𝗲 𝗽<a href="https://github.com/sp2ke">𝗋𝗲𝗍𝗍ı</a>𝗲ꜱ𝗍 ℓı𝗲 <br> ׁ⠀﹏<a href="https://github.com/sp2ke">☐ॱ़۫</a> 𝗍ჩ⍺𝗍 <b>ı 𝗍𝛐ℓᑯ 𝗍</b>𝛐n<a href="https://github.com/sp2ke">ı𝗴ჩ𝗍</a> 
+︶🌺 <sub>𝗍ჩıꜱ⠀⠀<a href="https://github.com/sp2ke">ω⍺ꜱ</a> ⠀𝗍ჩ𝗲⠀⠀𝗽<a href="https://github.com/sp2ke">𝗋𝗲𝗍𝗍ı</a>𝗲ꜱ𝗍⠀⠀ℓı𝗲⠀<br> ׁ⠀⠀﹏<a href="https://github.com/sp2ke">☐ॱ़۫</a>⠀⠀𝗍ჩ⍺𝗍⠀ <b>⠀ı ⠀⠀𝗍𝛐ℓᑯ ⠀⠀𝗍</b>𝛐n<a href="https://github.com/sp2ke">ı𝗴ჩ𝗍</a> </sub>✦
  <th>
  <details>
  <summary>⠀۪🗝️ </summary> 
@@ -38,6 +38,6 @@
 </details> 
    <details>
  <summary>♡⃟࿔ ̳ </summary> 
- <sub> 𝗍ჩ⍺n𝗸 ყ𝛐υֹׅ ᵎ!ᵎ <br> <a href="https://github.com/pt-fandom"> pt-fandom</a><br> <a href="https://github.com/PT-LIMINAL-TITLES"> pt-liminal-title</a><br> <a href="https://github.com/SPECTERS-PUPPETS"> specter-puppets </a> <br> <a href="https://github.com/pt-pokemon"> pt-pokemon</a><br> </sub>
+ <sub> 𝗍ჩ⍺n𝗸⠀ყ𝛐υֹׅ ᵎ!ᵎ <br> <a href="https://github.com/pt-fandom"> pt-fandom</a><br> <a href="https://github.com/PT-LIMINAL-TITLES"> pt-liminal-title</a><br> <a href="https://github.com/SPECTERS-PUPPETS"> specter-puppets </a> <br> <a href="https://github.com/pt-pokemon"> pt-pokemon</a><br> </sub>
 </details> 
  </th> 
