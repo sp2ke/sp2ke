@@ -27,7 +27,7 @@
 <div align="center"> 
  <table>
 <p>
-<tr><td align="left" width="250">
+<tr><td align="left" width="265">
  <img src="https://file.garden/ab34Y4SjXgezM_wx/tumblr_55df51a3fcdad119db01d022b991159c_2d8f1397_75.webp"> ♥︎♡˚ ۪ 𓂃 ⠀ı𝗇ƒ𝛐⠀<a href="https://fluffle.cc/rhode">¹</a> <a href="https://rentry.co/irlarg">²</a> <b>✧ 新</b><a href="https://duval.atabook.org/">book</a>ㅤ
  <br>
  <img src="https://file.garden/ab34Y4SjXgezM_wx/HXn0IpTXUAARr0u.png" width="105" align="center"> <a href="https://pluralkit.xyz/s/oyopcx"> 𐍬𝅮 ۪۪۪۪᳝۟  </a>p̽𝗸ı𝗍⠀ ׁྐ❚⠀ ू ⠀ ฺㅤฺฺ໋<br>
