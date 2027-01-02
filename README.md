@@ -38,6 +38,6 @@
 </details> 
    <details>
  <summary>⠀♡⃟࿔ ̳ </summary> 
- <sub> 𝗍ჩ⍺n𝗸⠀ყ𝛐υֹׅ ᵎ!ᵎ <br> <a href="https://github.com/pt-fandom"> pt-fandom</a><br> <a href="https://github.com/PT-LIMINAL-TITLES"> pt-liminal-title</a><br> <a href="https://github.com/SPECTERS-PUPPETS"> specter-puppets </a> <br> <a href="https://github.com/pt-pokemon"> pt-pokemon</a><br> </sub>
+ <sub> 𝗍ჩ⍺n𝗸⠀ყ𝛐υֹׅ ᵎ!ᵎ <br> <a href="https://github.com/pt-fandom"> pt-fandom</a><br> <a href="https://github.com/PT-LIMINAL-TITLES"> pt-liminal-title</a><br> <a href="https://github.com/SPECTERS-PUPPETS"> specter-puppets </a> <br> <a href="https://github.com/pt-pokemon"> pt-pokemon</a> <br> <a href="https://github.com/the-nominator"> the-nominator </a> <br> </sub>
 </details> 
  </th> 
